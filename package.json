@@ -1,0 +1,14 @@
+{
+  "name": "tp1-devops",
+  "version": "1.0.0",
+  "description": "Application d'exemple pour le TP 1 Devops : pipeline CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
